@@ -1,2 +1,4 @@
 # souryakumar-demo
-This is my first Git Repositary. Author - Sourya Kumar
+This is my first Git Repositary.
+<br>
+Author - Sourya Kumar
